@@ -28,7 +28,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://raw.githubusercontent.com/wangzhiguan72-droid/xihe-agent-marketplace/refs/tags/market-2026.12.11/assets/contest-modeling-apmcm-1.1.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/contest-modeling-apmcm-1.1.0.json"
         ],
         "sha256": "b31d0954e42847940e1b5dea392668830f036ae9d6d3275de667cacc55dc69ee",
         "homepage": "",
@@ -61,7 +61,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://raw.githubusercontent.com/wangzhiguan72-droid/xihe-agent-marketplace/refs/tags/market-2026.12.11/assets/my-mathorcup-bigdata-2026.12.11.1.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/my-mathorcup-bigdata-2026.12.11.1.json"
         ],
         "sha256": "0698c65bb15fccf900eaa0af960a21a892d5ee063f3f062466fda3dabb2a55ad",
         "homepage": "",
@@ -94,7 +94,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://raw.githubusercontent.com/wangzhiguan72-droid/xihe-agent-marketplace/refs/tags/market-2026.12.11/assets/my-cumcm-deepseek-2026.12.11.1.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/my-cumcm-deepseek-2026.12.11.1.json"
         ],
         "sha256": "abe53a2654ed8f357b5ac30d90e9463beecba95c05b47952240be54987fe997c",
         "homepage": "",
@@ -127,7 +127,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://raw.githubusercontent.com/wangzhiguan72-droid/xihe-agent-marketplace/refs/tags/market-2026.12.11/assets/contest-modeling-generic-1.0.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/contest-modeling-generic-1.0.0.json"
         ],
         "sha256": "0f3e96af6c976a8de46e33d69dc0564a19edd1d6060d18bad61327973e1402a1",
         "homepage": "",
@@ -160,7 +160,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://raw.githubusercontent.com/wangzhiguan72-droid/xihe-agent-marketplace/refs/tags/market-2026.12.11/assets/xihe-research-methods-1.2.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/xihe-research-methods-1.2.0.json"
         ],
         "sha256": "5d5d5ae4bce921ec4ae499164fecd911b0956e6542ed5e7b74ee3a830c870f10",
         "homepage": "",
@@ -193,7 +193,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://raw.githubusercontent.com/wangzhiguan72-droid/xihe-agent-marketplace/refs/tags/market-2026.12.11/assets/xihe-evidence-figures-1.1.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/xihe-evidence-figures-1.1.0.json"
         ],
         "sha256": "dabfc0b0fec2001c97778b934e1e0a92e556e85f86926bcf3e82ea67e2e54c30",
         "homepage": "",
@@ -226,7 +226,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://raw.githubusercontent.com/wangzhiguan72-droid/xihe-agent-marketplace/refs/tags/market-2026.12.11/assets/pde-award-solve-1.1.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/pde-award-solve-1.1.0.json"
         ],
         "sha256": "f9a9d1365a94de50ac0cabb6290f11489b4978c593c5eb1ceb4a7f078eb186b1",
         "homepage": "",
@@ -259,7 +259,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://raw.githubusercontent.com/wangzhiguan72-droid/xihe-agent-marketplace/refs/tags/market-2026.12.11/assets/evidence-figures-1.0.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/evidence-figures-1.0.0.json"
         ],
         "sha256": "d0e73ff900619cf1a7df06b274ddd0a8e7fa626c3487253c963276ed7a07fe0a",
         "homepage": "",
@@ -292,7 +292,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://raw.githubusercontent.com/wangzhiguan72-droid/xihe-agent-marketplace/refs/tags/market-2026.12.11/assets/jinwu-wallpaper-1.0.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/jinwu-wallpaper-1.0.0.json"
         ],
         "sha256": "dca84b017d95296d05f79a05d5aaea668f1dd906921b5b1e578d53de87f9a5a5",
         "homepage": "",
@@ -331,7 +331,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://raw.githubusercontent.com/wangzhiguan72-droid/xihe-agent-marketplace/refs/tags/market-2026.12.11/assets/academic-search-1.0.0.zip"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/academic-search-1.0.0.zip"
         ],
         "sha256": "a02921b0f3953a543b4da1f0b74052a30ee3807d8a150a050ce0501daac66ce9",
         "homepage": "",

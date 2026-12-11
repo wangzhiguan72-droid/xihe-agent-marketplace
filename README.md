@@ -16,7 +16,7 @@
 如需同步市场清单，可在「清单自更新」中填入以下地址，检查后点「应用更新」。清单更新和扩展安装分别由用户操作。
 
 ```text
-https://raw.githubusercontent.com/wangzhiguan72-droid/xihe-agent-marketplace/main/update-manifest.json
+https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/latest/download/update-manifest.json
 ```
 
 扩展来源和发布工具见 [羲和 Agent 主程序仓库](https://github.com/wangzhiguan72-droid/xihe-agent-desktop)。自有扩展可在客户端本机导入，也可用主程序仓库中的发布工具制作自己的分发包。
