@@ -11,7 +11,7 @@
         "id": "contest-modeling-apmcm",
         "name": "亚太杯 APMCM",
         "kind": "skill",
-        "version": "1.1.0",
+        "version": "1.2.1",
         "status": "published",
         "capabilities": [
           "modeling.contest"
@@ -28,23 +28,23 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/contest-modeling-apmcm-1.1.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11.2/contest-modeling-apmcm-1.2.1.json"
         ],
-        "sha256": "b31d0954e42847940e1b5dea392668830f036ae9d6d3275de667cacc55dc69ee",
+        "sha256": "aaba4aef80a53852d4b2215019e2cc3b671c37b7534be41bfa7991ab3b4df495",
         "homepage": "",
         "description": "英文赛项的逐问建模、Summary Sheet 与 LaTeX 交付。",
-        "bytes": 32469,
+        "bytes": 35503,
         "signature": {
           "alg": "ed25519",
           "key_id": "xihe-main",
-          "value": "N4Br5aMHii/v/kgY6L/onQLvgoPoHu/cG0PN1yKuzNV2OoB1KLsKmQXQU22rN8qwQjjx5pJgDd4MnCGBvJb/Bg=="
+          "value": "eAsrTAXWoJHpH4ePjJnK+OhIrCxIIrPh3/gxsCB8n0u0hJIGyYhXRq8SITr08tyD7zzxYt581k0utariW4MrBQ=="
         }
       },
       {
         "id": "my-mathorcup-bigdata",
         "name": "妈妈杯 MathorCup 大数据竞赛",
         "kind": "skill",
-        "version": "2026.12.11.1",
+        "version": "2026.12.11.2",
         "status": "published",
         "capabilities": [
           "modeling.contest"
@@ -61,20 +61,20 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/my-mathorcup-bigdata-2026.12.11.1.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11.2/my-mathorcup-bigdata-2026.12.11.2.json"
         ],
-        "sha256": "0698c65bb15fccf900eaa0af960a21a892d5ee063f3f062466fda3dabb2a55ad",
+        "sha256": "8f236004e51f39754fdba0e1ec8f0fb96689d0e47926dab5b1466fffacd56c8c",
         "homepage": "",
         "description": "按当届赛道、字段和提交要求进行数据审计、建模复算及论文交付。",
-        "bytes": 109779,
+        "bytes": 112653,
         "signature": {
           "alg": "ed25519",
           "key_id": "xihe-main",
-          "value": "ZMUbakhIr96ThH3CHQnmHXiJzfX9et8P6JDlWYD5PdtMF2yquJ5BfRnAl7iovEBzgN3h1too6fRrCP4WTFBHAQ=="
+          "value": "KKzWEshgsCEjGCQOfog7vAbLbGasHdtEM5tJRgxTynBuad+nyzbxctfOG9OLzOV5+IjFmdx3Da1wy/+3eqWdDA=="
         }
       },
       {
-        "id": "my-cumcm-deepseek",
+        "id": "my-cumcm-xihe",
         "name": "全国大学生数学建模竞赛",
         "kind": "skill",
         "version": "2026.12.11.1",
@@ -94,16 +94,16 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/my-cumcm-deepseek-2026.12.11.1.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11.2/my-cumcm-xihe-2026.12.11.1.json"
         ],
-        "sha256": "abe53a2654ed8f357b5ac30d90e9463beecba95c05b47952240be54987fe997c",
+        "sha256": "b955316e22d585cdd45e97b1b2f7e5a9c04ca614bdb2e8420532550e1309e070",
         "homepage": "",
-        "description": "国赛从选题、逐问计算到复核和论文交付的完整工作流。",
-        "bytes": 271366,
+        "description": "国赛从选题、逐问计算到复核和论文交付的羲和专用工作流。",
+        "bytes": 270106,
         "signature": {
           "alg": "ed25519",
           "key_id": "xihe-main",
-          "value": "K55hGN17YeeXLe48/B+11xBQ3xQXMuj6lvp3ObnMn8Bm+/ox9PhiH5d7ckiyOj1PejzINyc1lbxPSXr9YwTcBA=="
+          "value": "5d042yCv7DKJN+RPGj5XqSB06UlAZnHrFrFdYJvQP0EbJsH3L0gLBga3Yj5rLebEpEdzvX+uZhZqoHYa8BtkAA=="
         }
       },
       {
@@ -127,7 +127,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/contest-modeling-generic-1.0.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11.2/contest-modeling-generic-1.0.0.json"
         ],
         "sha256": "0f3e96af6c976a8de46e33d69dc0564a19edd1d6060d18bad61327973e1402a1",
         "homepage": "",
@@ -160,7 +160,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/xihe-research-methods-1.2.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11.2/xihe-research-methods-1.2.0.json"
         ],
         "sha256": "5d5d5ae4bce921ec4ae499164fecd911b0956e6542ed5e7b74ee3a830c870f10",
         "homepage": "",
@@ -193,7 +193,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/xihe-evidence-figures-1.1.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11.2/xihe-evidence-figures-1.1.0.json"
         ],
         "sha256": "dabfc0b0fec2001c97778b934e1e0a92e556e85f86926bcf3e82ea67e2e54c30",
         "homepage": "",
@@ -226,7 +226,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/pde-award-solve-1.1.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11.2/pde-award-solve-1.1.0.json"
         ],
         "sha256": "f9a9d1365a94de50ac0cabb6290f11489b4978c593c5eb1ceb4a7f078eb186b1",
         "homepage": "",
@@ -259,7 +259,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/evidence-figures-1.0.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11.2/evidence-figures-1.0.0.json"
         ],
         "sha256": "d0e73ff900619cf1a7df06b274ddd0a8e7fa626c3487253c963276ed7a07fe0a",
         "homepage": "",
@@ -292,7 +292,7 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/jinwu-wallpaper-1.0.0.json"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11.2/jinwu-wallpaper-1.0.0.json"
         ],
         "sha256": "dca84b017d95296d05f79a05d5aaea668f1dd906921b5b1e578d53de87f9a5a5",
         "homepage": "",
@@ -331,16 +331,16 @@
         "min_app": "2.11.1",
         "verified": true,
         "urls": [
-          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11/academic-search-1.0.0.zip"
+          "https://github.com/wangzhiguan72-droid/xihe-agent-marketplace/releases/download/market-2026.12.11.2/academic-search-1.0.0.zip"
         ],
-        "sha256": "a02921b0f3953a543b4da1f0b74052a30ee3807d8a150a050ce0501daac66ce9",
+        "sha256": "0a37fd0ff4afae6b20896cd80b5f267311965e402edaf304328d069ba3bf2449",
         "homepage": "",
         "description": "检索 Crossref 与 arXiv，读取论文元数据并生成引用。",
         "bytes": 5605,
         "signature": {
           "alg": "ed25519",
           "key_id": "xihe-main",
-          "value": "d/Z01TX9p/ubevrQY2tJLizf6Ek8NMc47GAzn+wl9kg6WhMWZ1YcGPiBa1+J4fKfCgFAIsZqSkIexyDR7K+qDQ=="
+          "value": "aZgfdfxNMYzLmc2YwkOZMbHY6ggvZkAdZmZn6wG0edTMREkqC1mcemB16UUWdA/8QLx+YBCOHEhMSAH6Q5RkCA=="
         }
       }
     ]
