@@ -1,6 +1,6 @@
 # 羲和 Agent 扩展市场
 
-适用于羲和 Agent 2.11.1 及以上版本。官方资产列在 [更新清单](update-manifest.json)，并随文件提供 SHA-256 和 Ed25519 签名。
+适用于羲和 Agent 2.11.1 及以上版本。[下载 Windows 便携版](https://github.com/wangzhiguan72-droid/xihe-agent-desktop/releases/latest)。官方资产列在 [更新清单](update-manifest.json)，并随文件提供 SHA-256 和 Ed25519 签名。
 
 | 类型 | 扩展 |
 | --- | --- |
